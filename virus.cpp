@@ -50,7 +50,7 @@ const wchar_t* fakeCommands[] = {
 	L"3. Click Repair your computer.",
 	L"If you do not have this disc, contact your system administrator or computer manufacturer for assistance.",
 	L"File: \Boot\BCD Status: 0xc000000f Info: An error occurred while attempting to read the boot configuration data.",
-	L"ENTER=Continue  ESC=Exit"
+	L"ENTER=Continue  ESC=Exit",
 };
 const int numCommands = sizeof(fakeCommands) / sizeof(fakeCommands[0]);
 
